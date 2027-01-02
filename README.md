@@ -1,25 +1,78 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Pushpender Mishra, Full-Stack Developer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Pushpender Mishra, Full-Stack Developer">
+</picture>
 
-<a href="https://www.linkedin.com/in/pushpender-mishra"><img src="assets/chip-linkedin.svg" height="40" alt="LinkedIn"/></a>
-<a href="https://github.com/pushpender1043"><img src="assets/chip-github.svg" height="40" alt="GitHub"/></a>
-<a href="https://leetcode.com/u/pushpender_1043/"><img src="assets/chip-leetcode.svg" height="40" alt="LeetCode"/></a>
-<a href="https://huggingface.co/pushpender1043"><img src="assets/chip-huggingface.svg" height="40" alt="Hugging Face"/></a>
-<a href="mailto:pushpendermishra01@gmail.com"><img src="assets/chip-mail.svg" height="40" alt="Mail"/></a>
+[LinkedIn](https://www.linkedin.com/in/pushpender-mishra-230134296/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/pushpender_1043/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/pushpender1043) &nbsp;·&nbsp; [Email](mailto:pushpendermishra01@gmail.com)
 
-<img src="assets/h-work.svg" width="100%" alt="Selected work"/>
+</div>
 
-<img src="assets/work.svg" width="100%" alt="datX, Growtix, Multilingual Translator, Jac Nutritions, Hackforge 2.0"/>
+<br>
 
-<img src="assets/h-stack.svg" width="100%" alt="Tools I build with"/>
+## Selected work
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack"/>
+| Project | Links |
+| :--- | :---: |
+| **Evalynx**<br>Smart exam platform with AI questions and on-device proctoring | [Live](https://evalynx-delta.vercel.app) · [Code](https://github.com/pushpender1043/evalynx) |
+| **Lexi**<br>AI companion with multilingual chat, voice calls and habit tracking | [Live](https://lexi-six-vert.vercel.app) · [Code](https://github.com/pushpender1043/lexi) |
+| **AgroTech**<br>Smart farming with crop disease detection and mandi prices | [Live](https://agrotech-oezu.vercel.app) · [Code](https://github.com/pushpender1043/agrotech) |
+| **Growtix**<br>AI coding practice with a code editor, hints and ranking | [Live](https://growtix.vercel.app) · [Code](https://github.com/pushpender1043/Growtix) |
+| **ChitChat**<br>Real-time chat with audio and video calls | [Live](https://chit-chat-nine-omega.vercel.app) · [Code](https://github.com/pushpender1043/chitchat-realtime-app) |
 
-<img src="assets/h-leetcode.svg" width="100%" alt="Problem solving"/>
+<br>
 
-<a href="https://leetcode.com/u/pushpender_1043/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode stats, streak and heatmap"/></a>
+## Experience
 
-<a href="mailto:pushpendermishra01@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something worth shipping"/></a>
+**Bharti Airtel** · Software Developer Intern · 2026<br>
+Built DatX, a prototype 5G network analytics dashboard with TypeScript, React and Supabase.
+
+**JAC Nutrition** · Full Stack Developer Intern · 2026<br>
+Worked on the Myura Wellness e-commerce site and built its admin panel with the MERN stack.
+
+**Skilligence EdTech** · Generative AI Intern · 2025<br>
+Built Sakhi, a desktop AI assistant, with Python and Groq APIs.
+
+<br>
+
+## Achievements
+
+🥇 **1st Position**, HackForge 2.0 · 24-hour hackathon<br>
+🥈 **1st Runner-Up**, NEXHACK 2.0 · 24-hour national level hackathon
+
+<br>
+
+## Toolkit
+
+**Languages** &nbsp; TypeScript · JavaScript · Python · C++ · SQL<br>
+**Frontend** &nbsp; React · Tailwind CSS · Framer Motion · Vite<br>
+**Backend** &nbsp; Node.js · Express · Socket.IO · WebRTC · REST APIs<br>
+**Data & Cloud** &nbsp; MongoDB · Supabase · Firebase · Vercel · GCP<br>
+**AI** &nbsp; Groq API · Gemini API · Prompt Engineering · Hugging Face
+
+<br>
+
+## Consistency
+
+<div align="center">
+
+<a href="https://github.com/pushpender1043">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
+  <img src="assets/github-light.svg" width="100%" alt="GitHub contributions and streak">
+</picture>
+</a>
+
+<a href="https://leetcode.com/u/pushpender_1043/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg">
+  <img src="assets/leetcode-light.svg" width="100%" alt="LeetCode problems solved and streak">
+</picture>
+</a>
+
+<br><br>
+
+<sub>Let’s build something useful.</sub>
 
 </div>
